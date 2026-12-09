@@ -1,0 +1,918 @@
+record_id,medicine_name,quantity,expiry_date,order_date,days_until_expiry,category
+1,Paracetamol,32,2027-08-15,2026-11-20,249.0,Pain Relief
+2,Amoxicillin,76,2027-05-20,2026-11-21,162.0,Antibiotic
+3,Paracetamol,30,2027-06-20,2026-11-22,193.0,Pain Relief
+4,Atorvastatin,92,2027-06-20,2026-11-22,193.0,Cholesterol
+5,Atorvastatin,76,,2026-11-21,,Cholesterol
+6,Paracetamol,90,2027-06-20,2026-11-21,193.0,Pain Relief
+7,Metformin,98,2027-06-20,2026-11-21,193.0,Diabetes
+8,Paracetamol,46,2027-05-20,2026-11-21,162.0,Pain Relief
+9,Atorvastatin,94,2027-05-20,2026-11-21,162.0,Cholesterol
+10,Atorvastatin,11,,2026-11-22,,Cholesterol
+11,Metformin,74,2027-08-15,2026-11-20,249.0,Diabetes
+12,Paracetamol,99,2027-06-20,2026-11-21,193.0,Pain Relief
+13,Paracetamol,49,2027-05-20,2026-11-21,162.0,Pain Relief
+14,Cetirizine,21,2027-08-15,2026-11-21,249.0,Allergy
+15,Metformin,90,2027-08-15,2026-11-22,249.0,Diabetes
+16,Paracetamol,69,2027-06-20,2026-11-22,193.0,Pain Relief
+17,Amoxicillin,35,,2026-11-22,,Antibiotic
+18,Atorvastatin,99,2027-08-15,2026-11-20,249.0,Cholesterol
+19,Amoxicillin,52,2027-08-15,2026-11-21,249.0,Antibiotic
+20,Paracetamol,28,2027-08-15,2026-11-22,249.0,Pain Relief
+21,Cetirizine,19,,2026-11-21,,Allergy
+22,Amoxicillin,96,2027-08-15,2026-11-22,249.0,Antibiotic
+23,Cetirizine,47,,2026-11-20,,Allergy
+24,Amoxicillin,97,2027-05-20,2026-11-20,162.0,Antibiotic
+25,Paracetamol,88,2027-06-20,2026-11-21,193.0,Pain Relief
+26,Atorvastatin,77,,2026-11-21,,Cholesterol
+27,Atorvastatin,88,2027-05-20,2026-11-22,162.0,Cholesterol
+28,Paracetamol,99,2027-08-15,2026-11-22,249.0,Pain Relief
+29,Metformin,21,,2026-11-21,,Diabetes
+30,Paracetamol,65,2027-08-15,2026-11-20,249.0,Pain Relief
+31,Atorvastatin,82,2027-08-15,2026-11-22,249.0,Cholesterol
+32,Atorvastatin,98,2027-08-15,2026-11-20,249.0,Cholesterol
+33,Atorvastatin,77,2027-05-20,2026-11-21,162.0,Cholesterol
+34,Cetirizine,40,2027-08-15,2026-11-20,249.0,Allergy
+35,Paracetamol,11,2027-05-20,2026-11-22,162.0,Pain Relief
+36,Cetirizine,17,2027-06-20,2026-11-22,193.0,Allergy
+37,Cetirizine,34,2027-06-20,2026-11-22,193.0,Allergy
+38,Atorvastatin,70,2027-06-20,2026-11-22,193.0,Cholesterol
+39,Amoxicillin,86,,2026-11-22,,Antibiotic
+40,Metformin,16,,2026-11-20,,Diabetes
+41,Amoxicillin,76,2027-05-20,2026-11-22,162.0,Antibiotic
+42,Amoxicillin,10,2027-05-20,2026-11-22,162.0,Antibiotic
+43,Paracetamol,43,2027-05-20,2026-11-20,162.0,Pain Relief
+44,Atorvastatin,28,,2026-11-22,,Cholesterol
+45,Amoxicillin,32,,2026-11-21,,Antibiotic
+46,Cetirizine,85,2027-05-20,2026-11-21,162.0,Allergy
+47,Metformin,94,,2026-11-20,,Diabetes
+48,Paracetamol,14,2027-08-15,2026-11-20,249.0,Pain Relief
+49,Amoxicillin,18,,2026-11-21,,Antibiotic
+50,Amoxicillin,10,2027-06-20,2026-11-21,193.0,Antibiotic
+51,Atorvastatin,12,2027-05-20,2026-11-20,162.0,Cholesterol
+52,Amoxicillin,28,,2026-11-21,,Antibiotic
+53,Paracetamol,50,2027-05-20,2026-11-21,162.0,Pain Relief
+54,Cetirizine,20,,2026-11-20,,Allergy
+55,Metformin,75,2027-05-20,2026-11-22,162.0,Diabetes
+56,Atorvastatin,8,2027-08-15,2026-11-20,249.0,Cholesterol
+57,Atorvastatin,8,2027-06-20,2026-11-22,193.0,Cholesterol
+58,Paracetamol,77,2027-05-20,2026-11-20,162.0,Pain Relief
+59,Amoxicillin,75,2027-06-20,2026-11-22,193.0,Antibiotic
+60,Paracetamol,85,,2026-11-22,,Pain Relief
+61,Atorvastatin,27,2027-08-15,2026-11-22,249.0,Cholesterol
+62,Metformin,17,,2026-11-22,,Diabetes
+63,Metformin,2,2027-05-20,2026-11-21,162.0,Diabetes
+64,Atorvastatin,10,2027-05-20,2026-11-22,162.0,Cholesterol
+65,Amoxicillin,45,2027-06-20,2026-11-20,193.0,Antibiotic
+66,Amoxicillin,57,2027-06-20,2026-11-22,193.0,Antibiotic
+67,Metformin,86,2027-05-20,2026-11-22,162.0,Diabetes
+68,Metformin,18,2027-05-20,2026-11-21,162.0,Diabetes
+69,Paracetamol,35,2027-06-20,2026-11-21,193.0,Pain Relief
+71,Metformin,7,2027-08-15,2026-11-20,249.0,Diabetes
+72,Cetirizine,1,2027-05-20,2026-11-21,162.0,Allergy
+73,Amoxicillin,21,2027-08-15,2026-11-22,249.0,Antibiotic
+74,Cetirizine,72,,2026-11-20,,Allergy
+75,Paracetamol,70,2027-06-20,2026-11-20,193.0,Pain Relief
+76,Metformin,56,2027-06-20,2026-11-20,193.0,Diabetes
+77,Paracetamol,46,2027-05-20,2026-11-20,162.0,Pain Relief
+78,Amoxicillin,100,2027-08-15,2026-11-22,249.0,Antibiotic
+79,Cetirizine,31,2027-06-20,2026-11-20,193.0,Allergy
+80,Amoxicillin,23,2027-05-20,2026-11-22,162.0,Antibiotic
+81,Metformin,86,,2026-11-22,,Diabetes
+82,Amoxicillin,49,2027-05-20,2026-11-20,162.0,Antibiotic
+83,Cetirizine,45,,2026-11-21,,Allergy
+84,Amoxicillin,52,2027-06-20,2026-11-21,193.0,Antibiotic
+85,Metformin,45,2027-08-15,2026-11-22,249.0,Diabetes
+86,Atorvastatin,4,2027-08-15,2026-11-20,249.0,Cholesterol
+87,Metformin,5,2027-08-15,2026-11-20,249.0,Diabetes
+88,Atorvastatin,56,2027-08-15,2026-11-22,249.0,Cholesterol
+89,Atorvastatin,33,2027-06-20,2026-11-20,193.0,Cholesterol
+90,Cetirizine,47,2027-06-20,2026-11-21,193.0,Allergy
+91,Paracetamol,80,2027-08-15,2026-11-21,249.0,Pain Relief
+92,Paracetamol,65,2027-08-15,2026-11-21,249.0,Pain Relief
+93,Cetirizine,71,2027-08-15,2026-11-20,249.0,Allergy
+94,Amoxicillin,87,,2026-11-22,,Antibiotic
+95,Amoxicillin,52,2027-08-15,2026-11-22,249.0,Antibiotic
+96,Paracetamol,56,2027-06-20,2026-11-22,193.0,Pain Relief
+97,Atorvastatin,57,,2026-11-21,,Cholesterol
+98,Amoxicillin,85,2027-06-20,2026-11-20,193.0,Antibiotic
+99,Metformin,12,2027-08-15,2026-11-20,249.0,Diabetes
+100,Metformin,19,2027-06-20,2026-11-20,193.0,Diabetes
+101,Paracetamol,79,,2026-11-20,,Pain Relief
+102,Cetirizine,92,2027-06-20,2026-11-22,193.0,Allergy
+103,Cetirizine,19,2027-06-20,2026-11-22,193.0,Allergy
+104,Paracetamol,100,2027-05-20,2026-11-21,162.0,Pain Relief
+105,Amoxicillin,7,,2026-11-22,,Antibiotic
+106,Amoxicillin,59,2027-05-20,2026-11-20,162.0,Antibiotic
+107,Cetirizine,97,2027-08-15,2026-11-21,249.0,Allergy
+108,Atorvastatin,71,,2026-11-21,,Cholesterol
+109,Amoxicillin,58,,2026-11-21,,Antibiotic
+110,Amoxicillin,99,2027-08-15,2026-11-22,249.0,Antibiotic
+111,Cetirizine,57,2027-08-15,2026-11-20,249.0,Allergy
+112,Metformin,41,2027-08-15,2026-11-22,249.0,Diabetes
+113,Paracetamol,50,2027-06-20,2026-11-22,193.0,Pain Relief
+114,Amoxicillin,54,2027-05-20,2026-11-21,162.0,Antibiotic
+115,Metformin,8,,2026-11-20,,Diabetes
+116,Cetirizine,98,2027-05-20,2026-11-22,162.0,Allergy
+117,Cetirizine,39,2027-08-15,2026-11-21,249.0,Allergy
+118,Cetirizine,63,2027-06-20,2026-11-20,193.0,Allergy
+119,Metformin,50,2027-05-20,2026-11-21,162.0,Diabetes
+120,Cetirizine,17,,2026-11-22,,Allergy
+121,Atorvastatin,76,,2026-11-22,,Cholesterol
+122,Paracetamol,18,,2026-11-21,,Pain Relief
+123,Amoxicillin,42,,2026-11-20,,Antibiotic
+124,Cetirizine,36,,2026-11-21,,Allergy
+125,Metformin,3,,2026-11-22,,Diabetes
+126,Atorvastatin,29,2027-08-15,2026-11-22,249.0,Cholesterol
+127,Paracetamol,97,2027-05-20,2026-11-20,162.0,Pain Relief
+128,Amoxicillin,80,2027-05-20,2026-11-20,162.0,Antibiotic
+129,Amoxicillin,73,2027-05-20,2026-11-20,162.0,Antibiotic
+130,Cetirizine,22,2027-08-15,2026-11-22,249.0,Allergy
+131,Atorvastatin,100,2027-05-20,2026-11-20,162.0,Cholesterol
+132,Metformin,40,2027-05-20,2026-11-22,162.0,Diabetes
+133,Cetirizine,10,2027-06-20,2026-11-22,193.0,Allergy
+134,Amoxicillin,88,2027-08-15,2026-11-22,249.0,Antibiotic
+135,Paracetamol,45,2027-05-20,2026-11-22,162.0,Pain Relief
+136,Cetirizine,65,2027-05-20,2026-11-22,162.0,Allergy
+137,Metformin,63,,2026-11-20,,Diabetes
+138,Cetirizine,91,,2026-11-20,,Allergy
+139,Cetirizine,79,2027-08-15,2026-11-22,249.0,Allergy
+140,Cetirizine,42,2027-08-15,2026-11-20,249.0,Allergy
+141,Paracetamol,32,,2026-11-21,,Pain Relief
+142,Atorvastatin,44,,2026-11-20,,Cholesterol
+144,Metformin,36,2027-08-15,2026-11-22,249.0,Diabetes
+145,Metformin,11,2027-06-20,2026-11-20,193.0,Diabetes
+146,Cetirizine,89,2027-06-20,2026-11-21,193.0,Allergy
+147,Cetirizine,12,2027-05-20,2026-11-21,162.0,Allergy
+148,Amoxicillin,40,2027-06-20,2026-11-22,193.0,Antibiotic
+149,Atorvastatin,55,2027-08-15,2026-11-22,249.0,Cholesterol
+150,Atorvastatin,35,,2026-11-21,,Cholesterol
+151,Metformin,41,2027-06-20,2026-11-20,193.0,Diabetes
+152,Atorvastatin,25,2027-06-20,2026-11-20,193.0,Cholesterol
+153,Cetirizine,13,2027-08-15,2026-11-20,249.0,Allergy
+154,Metformin,39,2027-06-20,2026-11-20,193.0,Diabetes
+155,Atorvastatin,7,2027-05-20,2026-11-22,162.0,Cholesterol
+156,Metformin,82,2027-06-20,2026-11-21,193.0,Diabetes
+157,Paracetamol,61,2027-08-15,2026-11-21,249.0,Pain Relief
+158,Cetirizine,33,2027-05-20,2026-11-21,162.0,Allergy
+159,Paracetamol,63,,2026-11-20,,Pain Relief
+160,Atorvastatin,20,2027-05-20,2026-11-20,162.0,Cholesterol
+161,Atorvastatin,32,2027-05-20,2026-11-20,162.0,Cholesterol
+162,Atorvastatin,100,2027-06-20,2026-11-22,193.0,Cholesterol
+163,Cetirizine,39,,2026-11-22,,Allergy
+164,Cetirizine,79,2027-05-20,2026-11-22,162.0,Allergy
+165,Paracetamol,81,2027-06-20,2026-11-20,193.0,Pain Relief
+166,Metformin,31,2027-06-20,2026-11-20,193.0,Diabetes
+167,Atorvastatin,53,2027-05-20,2026-11-21,162.0,Cholesterol
+168,Atorvastatin,30,2027-05-20,2026-11-21,162.0,Cholesterol
+169,Metformin,10,,2026-11-22,,Diabetes
+170,Amoxicillin,55,2027-06-20,2026-11-20,193.0,Antibiotic
+171,Atorvastatin,35,2027-06-20,2026-11-20,193.0,Cholesterol
+172,Paracetamol,77,2027-08-15,2026-11-22,249.0,Pain Relief
+173,Atorvastatin,16,,2026-11-21,,Cholesterol
+174,Metformin,65,2027-08-15,2026-11-22,249.0,Diabetes
+175,Cetirizine,56,2027-05-20,2026-11-22,162.0,Allergy
+176,Metformin,12,2027-05-20,2026-11-20,162.0,Diabetes
+177,Atorvastatin,98,2027-05-20,2026-11-22,162.0,Cholesterol
+178,Metformin,61,2027-06-20,2026-11-22,193.0,Diabetes
+179,Cetirizine,75,2027-06-20,2026-11-21,193.0,Allergy
+181,Metformin,21,2027-05-20,2026-11-21,162.0,Diabetes
+182,Cetirizine,85,2027-08-15,2026-11-21,249.0,Allergy
+183,Atorvastatin,41,2027-05-20,2026-11-21,162.0,Cholesterol
+184,Metformin,66,,2026-11-20,,Diabetes
+185,Atorvastatin,25,2027-05-20,2026-11-22,162.0,Cholesterol
+186,Metformin,81,,2026-11-21,,Diabetes
+187,Paracetamol,37,2027-06-20,2026-11-21,193.0,Pain Relief
+188,Cetirizine,91,2027-06-20,2026-11-20,193.0,Allergy
+189,Metformin,12,,2026-11-20,,Diabetes
+190,Paracetamol,83,2027-05-20,2026-11-20,162.0,Pain Relief
+191,Cetirizine,66,2027-08-15,2026-11-22,249.0,Allergy
+192,Metformin,61,,2026-11-20,,Diabetes
+193,Cetirizine,25,,2026-11-22,,Allergy
+194,Atorvastatin,9,2027-06-20,2026-11-21,193.0,Cholesterol
+195,Cetirizine,1,2027-08-15,2026-11-21,249.0,Allergy
+196,Metformin,20,,2026-11-21,,Diabetes
+197,Atorvastatin,71,2027-08-15,2026-11-22,249.0,Cholesterol
+198,Cetirizine,25,2027-08-15,2026-11-22,249.0,Allergy
+199,Amoxicillin,100,2027-06-20,2026-11-21,193.0,Antibiotic
+200,Paracetamol,91,,2026-11-21,,Pain Relief
+201,Cetirizine,64,2027-06-20,2026-11-20,193.0,Allergy
+202,Amoxicillin,13,2027-08-15,2026-11-21,249.0,Antibiotic
+203,Paracetamol,2,,2026-11-22,,Pain Relief
+205,Metformin,84,,2026-11-20,,Diabetes
+206,Metformin,41,,2026-11-22,,Diabetes
+207,Cetirizine,80,2027-05-20,2026-11-20,162.0,Allergy
+208,Amoxicillin,30,2027-08-15,2026-11-22,249.0,Antibiotic
+209,Paracetamol,98,2027-05-20,2026-11-22,162.0,Pain Relief
+210,Paracetamol,4,2027-08-15,2026-11-20,249.0,Pain Relief
+211,Metformin,46,2027-08-15,2026-11-21,249.0,Diabetes
+212,Cetirizine,73,,2026-11-22,,Allergy
+213,Amoxicillin,79,2027-05-20,2026-11-21,162.0,Antibiotic
+214,Atorvastatin,75,,2026-11-20,,Cholesterol
+215,Amoxicillin,59,2027-08-15,2026-11-21,249.0,Antibiotic
+216,Paracetamol,37,,2026-11-22,,Pain Relief
+217,Atorvastatin,45,,2026-11-22,,Cholesterol
+218,Metformin,89,,2026-11-21,,Diabetes
+219,Cetirizine,50,2027-06-20,2026-11-21,193.0,Allergy
+220,Paracetamol,74,2027-08-15,2026-11-21,249.0,Pain Relief
+221,Metformin,36,,2026-11-20,,Diabetes
+222,Atorvastatin,78,2027-05-20,2026-11-22,162.0,Cholesterol
+223,Cetirizine,100,2027-08-15,2026-11-20,249.0,Allergy
+224,Atorvastatin,82,2027-06-20,2026-11-20,193.0,Cholesterol
+225,Atorvastatin,81,2027-06-20,2026-11-20,193.0,Cholesterol
+226,Paracetamol,5,,2026-11-22,,Pain Relief
+227,Metformin,38,2027-05-20,2026-11-21,162.0,Diabetes
+228,Cetirizine,70,2027-06-20,2026-11-21,193.0,Allergy
+229,Atorvastatin,22,2027-08-15,2026-11-21,249.0,Cholesterol
+230,Cetirizine,96,2027-08-15,2026-11-21,249.0,Allergy
+231,Paracetamol,19,2027-05-20,2026-11-20,162.0,Pain Relief
+232,Cetirizine,12,2027-08-15,2026-11-21,249.0,Allergy
+233,Paracetamol,59,2027-05-20,2026-11-21,162.0,Pain Relief
+234,Metformin,14,2027-08-15,2026-11-22,249.0,Diabetes
+235,Amoxicillin,79,2027-08-15,2026-11-20,249.0,Antibiotic
+236,Paracetamol,90,,2026-11-21,,Pain Relief
+237,Cetirizine,5,2027-05-20,2026-11-21,162.0,Allergy
+238,Cetirizine,69,2027-06-20,2026-11-20,193.0,Allergy
+239,Cetirizine,76,,2026-11-22,,Allergy
+240,Amoxicillin,63,2027-05-20,2026-11-22,162.0,Antibiotic
+241,Cetirizine,5,2027-08-15,2026-11-22,249.0,Allergy
+242,Metformin,31,,2026-11-21,,Diabetes
+243,Paracetamol,70,2027-08-15,2026-11-22,249.0,Pain Relief
+244,Metformin,25,2027-08-15,2026-11-20,249.0,Diabetes
+245,Cetirizine,83,2027-06-20,2026-11-22,193.0,Allergy
+246,Atorvastatin,43,2027-05-20,2026-11-20,162.0,Cholesterol
+247,Amoxicillin,9,2027-06-20,2026-11-22,193.0,Antibiotic
+248,Amoxicillin,43,2027-06-20,2026-11-20,193.0,Antibiotic
+249,Atorvastatin,17,2027-06-20,2026-11-22,193.0,Cholesterol
+250,Metformin,85,2027-05-20,2026-11-20,162.0,Diabetes
+251,Amoxicillin,76,2027-06-20,2026-11-21,193.0,Antibiotic
+252,Paracetamol,17,2027-05-20,2026-11-22,162.0,Pain Relief
+253,Cetirizine,61,2027-05-20,2026-11-21,162.0,Allergy
+254,Metformin,58,2027-05-20,2026-11-22,162.0,Diabetes
+255,Amoxicillin,94,2027-05-20,2026-11-22,162.0,Antibiotic
+256,Atorvastatin,8,2027-05-20,2026-11-21,162.0,Cholesterol
+257,Cetirizine,63,2027-05-20,2026-11-22,162.0,Allergy
+258,Cetirizine,42,2027-05-20,2026-11-22,162.0,Allergy
+259,Amoxicillin,80,2027-08-15,2026-11-22,249.0,Antibiotic
+260,Atorvastatin,49,2027-08-15,2026-11-22,249.0,Cholesterol
+261,Atorvastatin,13,,2026-11-22,,Cholesterol
+262,Paracetamol,56,2027-06-20,2026-11-21,193.0,Pain Relief
+263,Amoxicillin,52,,2026-11-21,,Antibiotic
+264,Paracetamol,86,2027-08-15,2026-11-21,249.0,Pain Relief
+265,Metformin,9,,2026-11-20,,Diabetes
+266,Paracetamol,96,2027-05-20,2026-11-22,162.0,Pain Relief
+267,Metformin,76,2027-05-20,2026-11-22,162.0,Diabetes
+269,Cetirizine,37,2027-05-20,2026-11-22,162.0,Allergy
+270,Metformin,20,2027-06-20,2026-11-22,193.0,Diabetes
+271,Cetirizine,45,2027-05-20,2026-11-22,162.0,Allergy
+273,Cetirizine,78,2027-05-20,2026-11-22,162.0,Allergy
+274,Metformin,90,2027-08-15,2026-11-21,249.0,Diabetes
+275,Metformin,19,2027-06-20,2026-11-22,193.0,Diabetes
+276,Cetirizine,12,2027-05-20,2026-11-22,162.0,Allergy
+277,Atorvastatin,59,,2026-11-21,,Cholesterol
+280,Atorvastatin,35,2027-05-20,2026-11-21,162.0,Cholesterol
+281,Cetirizine,54,,2026-11-21,,Allergy
+282,Amoxicillin,45,2027-05-20,2026-11-21,162.0,Antibiotic
+283,Paracetamol,68,,2026-11-22,,Pain Relief
+284,Metformin,77,,2026-11-20,,Diabetes
+285,Paracetamol,99,2027-06-20,2026-11-20,193.0,Pain Relief
+286,Metformin,1,2027-05-20,2026-11-21,162.0,Diabetes
+287,Cetirizine,69,,2026-11-22,,Allergy
+288,Amoxicillin,10,2027-08-15,2026-11-21,249.0,Antibiotic
+289,Paracetamol,10,,2026-11-21,,Pain Relief
+290,Atorvastatin,91,,2026-11-22,,Cholesterol
+291,Cetirizine,3,,2026-11-21,,Allergy
+292,Amoxicillin,89,,2026-11-21,,Antibiotic
+293,Paracetamol,32,2027-05-20,2026-11-21,162.0,Pain Relief
+294,Atorvastatin,51,2027-05-20,2026-11-21,162.0,Cholesterol
+295,Metformin,10,2027-06-20,2026-11-22,193.0,Diabetes
+296,Paracetamol,100,2027-06-20,2026-11-21,193.0,Pain Relief
+298,Amoxicillin,78,2027-06-20,2026-11-20,193.0,Antibiotic
+299,Paracetamol,60,,2026-11-22,,Pain Relief
+300,Atorvastatin,81,2027-08-15,2026-11-21,249.0,Cholesterol
+301,Amoxicillin,57,,2026-11-22,,Antibiotic
+302,Metformin,46,2027-05-20,2026-11-22,162.0,Diabetes
+303,Paracetamol,5,,2026-11-20,,Pain Relief
+304,Metformin,83,2027-05-20,2026-11-20,162.0,Diabetes
+305,Atorvastatin,60,,2026-11-22,,Cholesterol
+306,Atorvastatin,58,2027-05-20,2026-11-22,162.0,Cholesterol
+307,Amoxicillin,65,,2026-11-20,,Antibiotic
+308,Paracetamol,92,2027-08-15,2026-11-20,249.0,Pain Relief
+309,Atorvastatin,32,2027-05-20,2026-11-22,162.0,Cholesterol
+311,Metformin,87,2027-08-15,2026-11-22,249.0,Diabetes
+312,Paracetamol,9,2027-08-15,2026-11-21,249.0,Pain Relief
+313,Paracetamol,37,,2026-11-21,,Pain Relief
+314,Atorvastatin,11,2027-08-15,2026-11-22,249.0,Cholesterol
+315,Amoxicillin,84,2027-08-15,2026-11-22,249.0,Antibiotic
+316,Cetirizine,40,2027-05-20,2026-11-22,162.0,Allergy
+317,Cetirizine,17,2027-08-15,2026-11-22,249.0,Allergy
+318,Atorvastatin,66,,2026-11-21,,Cholesterol
+319,Paracetamol,28,2027-06-20,2026-11-21,193.0,Pain Relief
+320,Cetirizine,20,2027-06-20,2026-11-20,193.0,Allergy
+321,Metformin,65,2027-05-20,2026-11-22,162.0,Diabetes
+322,Atorvastatin,99,2027-08-15,2026-11-22,249.0,Cholesterol
+323,Amoxicillin,21,2027-06-20,2026-11-20,193.0,Antibiotic
+324,Atorvastatin,93,2027-06-20,2026-11-21,193.0,Cholesterol
+325,Paracetamol,57,2027-06-20,2026-11-22,193.0,Pain Relief
+326,Metformin,30,,2026-11-22,,Diabetes
+327,Amoxicillin,25,,2026-11-21,,Antibiotic
+328,Atorvastatin,99,,2026-11-21,,Cholesterol
+329,Cetirizine,21,,2026-11-20,,Allergy
+330,Atorvastatin,7,2027-08-15,2026-11-22,249.0,Cholesterol
+331,Cetirizine,92,2027-05-20,2026-11-22,162.0,Allergy
+333,Atorvastatin,12,,2026-11-20,,Cholesterol
+334,Cetirizine,54,2027-05-20,2026-11-20,162.0,Allergy
+335,Cetirizine,50,2027-06-20,2026-11-20,193.0,Allergy
+336,Metformin,13,2027-08-15,2026-11-22,249.0,Diabetes
+337,Metformin,5,2027-06-20,2026-11-21,193.0,Diabetes
+338,Cetirizine,98,2027-06-20,2026-11-22,193.0,Allergy
+339,Cetirizine,11,2027-05-20,2026-11-20,162.0,Allergy
+340,Metformin,71,2027-06-20,2026-11-22,193.0,Diabetes
+341,Atorvastatin,100,2027-05-20,2026-11-21,162.0,Cholesterol
+342,Amoxicillin,31,2027-05-20,2026-11-21,162.0,Antibiotic
+343,Atorvastatin,64,2027-05-20,2026-11-22,162.0,Cholesterol
+344,Atorvastatin,92,2027-06-20,2026-11-20,193.0,Cholesterol
+345,Metformin,31,2027-08-15,2026-11-22,249.0,Diabetes
+346,Cetirizine,68,2027-05-20,2026-11-21,162.0,Allergy
+348,Paracetamol,33,2027-08-15,2026-11-22,249.0,Pain Relief
+349,Paracetamol,45,2027-05-20,2026-11-20,162.0,Pain Relief
+350,Paracetamol,18,2027-08-15,2026-11-20,249.0,Pain Relief
+351,Metformin,100,2027-06-20,2026-11-22,193.0,Diabetes
+352,Cetirizine,81,,2026-11-20,,Allergy
+353,Amoxicillin,5,,2026-11-21,,Antibiotic
+354,Amoxicillin,6,2027-06-20,2026-11-21,193.0,Antibiotic
+355,Metformin,33,,2026-11-20,,Diabetes
+356,Amoxicillin,84,2027-05-20,2026-11-21,162.0,Antibiotic
+357,Metformin,56,2027-08-15,2026-11-21,249.0,Diabetes
+358,Cetirizine,44,,2026-11-20,,Allergy
+359,Cetirizine,67,2027-08-15,2026-11-21,249.0,Allergy
+360,Paracetamol,56,2027-05-20,2026-11-22,162.0,Pain Relief
+361,Amoxicillin,14,2027-08-15,2026-11-20,249.0,Antibiotic
+362,Metformin,58,2027-08-15,2026-11-22,249.0,Diabetes
+364,Paracetamol,79,2027-08-15,2026-11-21,249.0,Pain Relief
+365,Metformin,10,2027-05-20,2026-11-22,162.0,Diabetes
+366,Cetirizine,4,2027-06-20,2026-11-20,193.0,Allergy
+367,Atorvastatin,5,,2026-11-20,,Cholesterol
+368,Paracetamol,47,2027-08-15,2026-11-21,249.0,Pain Relief
+369,Atorvastatin,87,2027-06-20,2026-11-21,193.0,Cholesterol
+370,Metformin,74,2027-05-20,2026-11-20,162.0,Diabetes
+371,Atorvastatin,84,2027-08-15,2026-11-21,249.0,Cholesterol
+372,Amoxicillin,95,2027-05-20,2026-11-20,162.0,Antibiotic
+373,Cetirizine,34,2027-05-20,2026-11-21,162.0,Allergy
+374,Cetirizine,89,2027-08-15,2026-11-21,249.0,Allergy
+375,Amoxicillin,58,2027-05-20,2026-11-20,162.0,Antibiotic
+376,Cetirizine,86,2027-08-15,2026-11-21,249.0,Allergy
+377,Paracetamol,39,2027-08-15,2026-11-20,249.0,Pain Relief
+378,Amoxicillin,16,2027-06-20,2026-11-20,193.0,Antibiotic
+379,Amoxicillin,4,,2026-11-21,,Antibiotic
+380,Atorvastatin,71,,2026-11-20,,Cholesterol
+381,Atorvastatin,40,2027-05-20,2026-11-21,162.0,Cholesterol
+382,Cetirizine,74,,2026-11-20,,Allergy
+383,Amoxicillin,58,2027-05-20,2026-11-21,162.0,Antibiotic
+384,Atorvastatin,99,2027-06-20,2026-11-20,193.0,Cholesterol
+385,Cetirizine,16,2027-05-20,2026-11-22,162.0,Allergy
+386,Amoxicillin,42,2027-06-20,2026-11-22,193.0,Antibiotic
+387,Amoxicillin,11,2027-08-15,2026-11-21,249.0,Antibiotic
+388,Amoxicillin,17,2027-08-15,2026-11-22,249.0,Antibiotic
+390,Amoxicillin,22,2027-06-20,2026-11-22,193.0,Antibiotic
+391,Atorvastatin,73,2027-08-15,2026-11-20,249.0,Cholesterol
+392,Paracetamol,84,2027-08-15,2026-11-20,249.0,Pain Relief
+394,Atorvastatin,62,2027-08-15,2026-11-20,249.0,Cholesterol
+395,Cetirizine,89,2027-05-20,2026-11-20,162.0,Allergy
+396,Amoxicillin,60,,2026-11-20,,Antibiotic
+397,Metformin,92,2027-08-15,2026-11-21,249.0,Diabetes
+399,Atorvastatin,31,2027-08-15,2026-11-21,249.0,Cholesterol
+400,Paracetamol,19,2027-06-20,2026-11-20,193.0,Pain Relief
+401,Paracetamol,79,,2026-11-21,,Pain Relief
+403,Metformin,64,2027-06-20,2026-11-22,193.0,Diabetes
+404,Cetirizine,64,2027-08-15,2026-11-20,249.0,Allergy
+405,Paracetamol,31,,2026-11-20,,Pain Relief
+406,Atorvastatin,37,2027-05-20,2026-11-21,162.0,Cholesterol
+407,Atorvastatin,37,,2026-11-22,,Cholesterol
+409,Metformin,6,2027-08-15,2026-11-21,249.0,Diabetes
+410,Paracetamol,47,2027-06-20,2026-11-22,193.0,Pain Relief
+411,Metformin,98,,2026-11-22,,Diabetes
+412,Metformin,17,2027-05-20,2026-11-20,162.0,Diabetes
+413,Cetirizine,72,2027-08-15,2026-11-21,249.0,Allergy
+415,Paracetamol,61,2027-08-15,2026-11-22,249.0,Pain Relief
+416,Cetirizine,42,2027-06-20,2026-11-22,193.0,Allergy
+417,Metformin,76,2027-08-15,2026-11-21,249.0,Diabetes
+419,Metformin,48,2027-05-20,2026-11-21,162.0,Diabetes
+420,Paracetamol,93,2027-08-15,2026-11-22,249.0,Pain Relief
+421,Paracetamol,84,2027-08-15,2026-11-22,249.0,Pain Relief
+422,Atorvastatin,75,2027-05-20,2026-11-21,162.0,Cholesterol
+423,Amoxicillin,19,,2026-11-22,,Antibiotic
+424,Amoxicillin,25,2027-05-20,2026-11-20,162.0,Antibiotic
+425,Cetirizine,53,2027-06-20,2026-11-22,193.0,Allergy
+426,Amoxicillin,95,,2026-11-22,,Antibiotic
+427,Paracetamol,72,2027-06-20,2026-11-21,193.0,Pain Relief
+428,Cetirizine,23,2027-08-15,2026-11-21,249.0,Allergy
+429,Atorvastatin,87,2027-08-15,2026-11-22,249.0,Cholesterol
+430,Metformin,32,2027-06-20,2026-11-21,193.0,Diabetes
+431,Atorvastatin,99,2027-08-15,2026-11-21,249.0,Cholesterol
+432,Amoxicillin,41,,2026-11-21,,Antibiotic
+433,Metformin,37,2027-08-15,2026-11-20,249.0,Diabetes
+434,Atorvastatin,51,,2026-11-21,,Cholesterol
+435,Amoxicillin,92,2027-08-15,2026-11-20,249.0,Antibiotic
+436,Metformin,96,2027-08-15,2026-11-21,249.0,Diabetes
+437,Amoxicillin,72,2027-08-15,2026-11-22,249.0,Antibiotic
+438,Metformin,32,2027-06-20,2026-11-20,193.0,Diabetes
+439,Atorvastatin,7,2027-06-20,2026-11-20,193.0,Cholesterol
+440,Cetirizine,13,,2026-11-22,,Allergy
+441,Amoxicillin,53,2027-06-20,2026-11-22,193.0,Antibiotic
+442,Cetirizine,97,2027-06-20,2026-11-21,193.0,Allergy
+443,Metformin,99,2027-05-20,2026-11-20,162.0,Diabetes
+444,Atorvastatin,23,2027-05-20,2026-11-21,162.0,Cholesterol
+445,Amoxicillin,51,2027-05-20,2026-11-21,162.0,Antibiotic
+446,Amoxicillin,5,2027-08-15,2026-11-20,249.0,Antibiotic
+447,Metformin,43,2027-05-20,2026-11-21,162.0,Diabetes
+448,Cetirizine,18,,2026-11-22,,Allergy
+449,Cetirizine,43,2027-05-20,2026-11-20,162.0,Allergy
+450,Cetirizine,2,2027-06-20,2026-11-22,193.0,Allergy
+451,Metformin,23,2027-06-20,2026-11-22,193.0,Diabetes
+453,Paracetamol,62,2027-06-20,2026-11-21,193.0,Pain Relief
+454,Amoxicillin,31,,2026-11-21,,Antibiotic
+455,Metformin,75,2027-08-15,2026-11-22,249.0,Diabetes
+456,Atorvastatin,89,2027-08-15,2026-11-20,249.0,Cholesterol
+457,Paracetamol,40,,2026-11-20,,Pain Relief
+458,Cetirizine,89,2027-08-15,2026-11-20,249.0,Allergy
+459,Metformin,29,2027-06-20,2026-11-20,193.0,Diabetes
+460,Cetirizine,54,2027-08-15,2026-11-22,249.0,Allergy
+461,Atorvastatin,98,2027-06-20,2026-11-20,193.0,Cholesterol
+462,Atorvastatin,68,2027-05-20,2026-11-21,162.0,Cholesterol
+463,Atorvastatin,73,2027-05-20,2026-11-20,162.0,Cholesterol
+464,Paracetamol,74,2027-06-20,2026-11-22,193.0,Pain Relief
+465,Amoxicillin,15,,2026-11-22,,Antibiotic
+466,Amoxicillin,12,,2026-11-22,,Antibiotic
+468,Cetirizine,72,2027-05-20,2026-11-21,162.0,Allergy
+470,Amoxicillin,55,2027-05-20,2026-11-21,162.0,Antibiotic
+471,Paracetamol,9,2027-05-20,2026-11-21,162.0,Pain Relief
+473,Cetirizine,58,,2026-11-21,,Allergy
+474,Cetirizine,84,2027-06-20,2026-11-21,193.0,Allergy
+475,Paracetamol,68,,2026-11-20,,Pain Relief
+476,Amoxicillin,39,2027-05-20,2026-11-21,162.0,Antibiotic
+477,Atorvastatin,30,,2026-11-20,,Cholesterol
+480,Amoxicillin,77,2027-05-20,2026-11-20,162.0,Antibiotic
+481,Cetirizine,32,2027-05-20,2026-11-22,162.0,Allergy
+483,Paracetamol,30,2027-08-15,2026-11-22,249.0,Pain Relief
+485,Amoxicillin,53,2027-06-20,2026-11-21,193.0,Antibiotic
+486,Metformin,81,2027-06-20,2026-11-22,193.0,Diabetes
+488,Cetirizine,90,2027-08-15,2026-11-21,249.0,Allergy
+489,Cetirizine,24,,2026-11-22,,Allergy
+490,Cetirizine,39,2027-06-20,2026-11-22,193.0,Allergy
+491,Amoxicillin,72,2027-05-20,2026-11-21,162.0,Antibiotic
+493,Metformin,58,2027-05-20,2026-11-21,162.0,Diabetes
+494,Paracetamol,7,2027-06-20,2026-11-21,193.0,Pain Relief
+495,Cetirizine,10,2027-05-20,2026-11-20,162.0,Allergy
+496,Atorvastatin,62,2027-06-20,2026-11-20,193.0,Cholesterol
+497,Metformin,28,2027-05-20,2026-11-20,162.0,Diabetes
+498,Paracetamol,32,,2026-11-22,,Pain Relief
+499,Atorvastatin,31,,2026-11-22,,Cholesterol
+500,Metformin,60,,2026-11-22,,Diabetes
+501,Metformin,66,2027-08-15,2026-11-21,249.0,Diabetes
+502,Cetirizine,98,,2026-11-21,,Allergy
+503,Amoxicillin,6,,2026-11-22,,Antibiotic
+504,Amoxicillin,34,2027-05-20,2026-11-22,162.0,Antibiotic
+505,Atorvastatin,38,,2026-11-20,,Cholesterol
+506,Amoxicillin,73,,2026-11-20,,Antibiotic
+507,Cetirizine,33,2027-08-15,2026-11-21,249.0,Allergy
+508,Cetirizine,22,2027-08-15,2026-11-20,249.0,Allergy
+509,Atorvastatin,68,2027-05-20,2026-11-20,162.0,Cholesterol
+510,Paracetamol,98,2027-05-20,2026-11-20,162.0,Pain Relief
+511,Cetirizine,9,2027-06-20,2026-11-22,193.0,Allergy
+512,Amoxicillin,48,,2026-11-20,,Antibiotic
+513,Atorvastatin,85,,2026-11-21,,Cholesterol
+514,Paracetamol,2,,2026-11-20,,Pain Relief
+515,Atorvastatin,3,2027-08-15,2026-11-22,249.0,Cholesterol
+516,Cetirizine,14,2027-06-20,2026-11-20,193.0,Allergy
+517,Atorvastatin,80,2027-06-20,2026-11-22,193.0,Cholesterol
+518,Metformin,51,2027-08-15,2026-11-20,249.0,Diabetes
+519,Metformin,73,,2026-11-20,,Diabetes
+520,Amoxicillin,84,2027-05-20,2026-11-22,162.0,Antibiotic
+521,Paracetamol,49,,2026-11-22,,Pain Relief
+522,Cetirizine,90,2027-05-20,2026-11-20,162.0,Allergy
+523,Paracetamol,83,,2026-11-21,,Pain Relief
+525,Amoxicillin,35,,2026-11-20,,Antibiotic
+527,Paracetamol,3,2027-08-15,2026-11-20,249.0,Pain Relief
+528,Atorvastatin,10,,2026-11-21,,Cholesterol
+530,Metformin,89,2027-06-20,2026-11-22,193.0,Diabetes
+531,Paracetamol,7,2027-08-15,2026-11-20,249.0,Pain Relief
+532,Cetirizine,44,2027-05-20,2026-11-22,162.0,Allergy
+533,Atorvastatin,100,,2026-11-21,,Cholesterol
+535,Metformin,56,,2026-11-20,,Diabetes
+536,Atorvastatin,99,2027-05-20,2026-11-22,162.0,Cholesterol
+537,Metformin,11,2027-05-20,2026-11-21,162.0,Diabetes
+538,Amoxicillin,95,2027-06-20,2026-11-21,193.0,Antibiotic
+540,Cetirizine,14,2027-08-15,2026-11-20,249.0,Allergy
+541,Paracetamol,72,,2026-11-22,,Pain Relief
+542,Atorvastatin,12,2027-05-20,2026-11-21,162.0,Cholesterol
+543,Atorvastatin,50,2027-08-15,2026-11-20,249.0,Cholesterol
+544,Metformin,93,2027-05-20,2026-11-22,162.0,Diabetes
+545,Amoxicillin,88,2027-06-20,2026-11-21,193.0,Antibiotic
+546,Amoxicillin,35,2027-08-15,2026-11-21,249.0,Antibiotic
+547,Amoxicillin,36,,2026-11-21,,Antibiotic
+548,Metformin,47,2027-05-20,2026-11-21,162.0,Diabetes
+549,Amoxicillin,77,,2026-11-22,,Antibiotic
+550,Amoxicillin,39,2027-06-20,2026-11-20,193.0,Antibiotic
+551,Cetirizine,43,,2026-11-21,,Allergy
+552,Metformin,39,2027-06-20,2026-11-21,193.0,Diabetes
+553,Atorvastatin,62,2027-06-20,2026-11-21,193.0,Cholesterol
+554,Amoxicillin,38,2027-08-15,2026-11-22,249.0,Antibiotic
+555,Cetirizine,42,2027-06-20,2026-11-21,193.0,Allergy
+556,Metformin,47,,2026-11-20,,Diabetes
+557,Atorvastatin,88,2027-06-20,2026-11-22,193.0,Cholesterol
+558,Paracetamol,91,,2026-11-20,,Pain Relief
+559,Cetirizine,53,2027-05-20,2026-11-22,162.0,Allergy
+560,Cetirizine,31,2027-08-15,2026-11-21,249.0,Allergy
+561,Amoxicillin,10,,2026-11-21,,Antibiotic
+562,Atorvastatin,69,,2026-11-22,,Cholesterol
+563,Cetirizine,90,2027-08-15,2026-11-22,249.0,Allergy
+564,Atorvastatin,14,2027-05-20,2026-11-20,162.0,Cholesterol
+565,Metformin,73,2027-05-20,2026-11-22,162.0,Diabetes
+566,Cetirizine,56,2027-08-15,2026-11-20,249.0,Allergy
+567,Paracetamol,66,2027-06-20,2026-11-22,193.0,Pain Relief
+568,Atorvastatin,58,2027-06-20,2026-11-21,193.0,Cholesterol
+569,Cetirizine,45,2027-06-20,2026-11-20,193.0,Allergy
+570,Cetirizine,11,,2026-11-20,,Allergy
+571,Amoxicillin,59,2027-08-15,2026-11-20,249.0,Antibiotic
+572,Atorvastatin,13,,2026-11-21,,Cholesterol
+573,Cetirizine,6,2027-08-15,2026-11-22,249.0,Allergy
+574,Paracetamol,83,2027-08-15,2026-11-20,249.0,Pain Relief
+575,Amoxicillin,67,2027-06-20,2026-11-20,193.0,Antibiotic
+576,Atorvastatin,60,,2026-11-20,,Cholesterol
+577,Cetirizine,82,2027-06-20,2026-11-22,193.0,Allergy
+578,Cetirizine,58,2027-06-20,2026-11-22,193.0,Allergy
+579,Cetirizine,27,2027-06-20,2026-11-21,193.0,Allergy
+580,Paracetamol,47,2027-06-20,2026-11-21,193.0,Pain Relief
+581,Amoxicillin,86,2027-08-15,2026-11-21,249.0,Antibiotic
+582,Atorvastatin,77,2027-08-15,2026-11-21,249.0,Cholesterol
+583,Atorvastatin,45,2027-05-20,2026-11-21,162.0,Cholesterol
+585,Paracetamol,16,2027-08-15,2026-11-20,249.0,Pain Relief
+586,Metformin,89,2027-08-15,2026-11-20,249.0,Diabetes
+587,Atorvastatin,74,2027-06-20,2026-11-21,193.0,Cholesterol
+588,Cetirizine,72,2027-06-20,2026-11-20,193.0,Allergy
+589,Cetirizine,41,2027-06-20,2026-11-21,193.0,Allergy
+590,Atorvastatin,2,2027-08-15,2026-11-21,249.0,Cholesterol
+591,Amoxicillin,72,,2026-11-22,,Antibiotic
+592,Cetirizine,54,,2026-11-22,,Allergy
+593,Cetirizine,73,2027-05-20,2026-11-20,162.0,Allergy
+594,Amoxicillin,29,2027-08-15,2026-11-22,249.0,Antibiotic
+595,Metformin,73,,2026-11-22,,Diabetes
+596,Cetirizine,74,2027-05-20,2026-11-20,162.0,Allergy
+597,Metformin,70,2027-08-15,2026-11-20,249.0,Diabetes
+598,Cetirizine,14,,2026-11-22,,Allergy
+600,Metformin,57,2027-05-20,2026-11-20,162.0,Diabetes
+601,Amoxicillin,91,2027-08-15,2026-11-22,249.0,Antibiotic
+602,Cetirizine,27,2027-06-20,2026-11-20,193.0,Allergy
+606,Paracetamol,90,2027-06-20,2026-11-20,193.0,Pain Relief
+607,Amoxicillin,32,2027-08-15,2026-11-22,249.0,Antibiotic
+608,Cetirizine,81,2027-08-15,2026-11-21,249.0,Allergy
+609,Cetirizine,52,2027-05-20,2026-11-22,162.0,Allergy
+610,Metformin,59,2027-08-15,2026-11-21,249.0,Diabetes
+611,Metformin,94,2027-05-20,2026-11-21,162.0,Diabetes
+612,Metformin,28,,2026-11-21,,Diabetes
+613,Amoxicillin,37,2027-08-15,2026-11-21,249.0,Antibiotic
+614,Atorvastatin,44,,2026-11-22,,Cholesterol
+615,Paracetamol,3,,2026-11-20,,Pain Relief
+616,Amoxicillin,55,2027-05-20,2026-11-20,162.0,Antibiotic
+617,Amoxicillin,21,2027-08-15,2026-11-21,249.0,Antibiotic
+618,Paracetamol,11,2027-08-15,2026-11-21,249.0,Pain Relief
+619,Amoxicillin,93,2027-08-15,2026-11-22,249.0,Antibiotic
+620,Amoxicillin,91,2027-05-20,2026-11-20,162.0,Antibiotic
+622,Amoxicillin,2,,2026-11-20,,Antibiotic
+623,Metformin,89,,2026-11-20,,Diabetes
+624,Cetirizine,12,,2026-11-22,,Allergy
+627,Amoxicillin,79,2027-05-20,2026-11-22,162.0,Antibiotic
+628,Amoxicillin,81,2027-06-20,2026-11-22,193.0,Antibiotic
+629,Amoxicillin,28,,2026-11-20,,Antibiotic
+630,Paracetamol,76,2027-05-20,2026-11-22,162.0,Pain Relief
+631,Cetirizine,41,,2026-11-20,,Allergy
+632,Amoxicillin,32,2027-05-20,2026-11-22,162.0,Antibiotic
+633,Atorvastatin,100,2027-08-15,2026-11-22,249.0,Cholesterol
+634,Paracetamol,27,2027-08-15,2026-11-22,249.0,Pain Relief
+635,Atorvastatin,38,,2026-11-22,,Cholesterol
+636,Paracetamol,64,2027-06-20,2026-11-21,193.0,Pain Relief
+637,Paracetamol,68,2027-05-20,2026-11-20,162.0,Pain Relief
+638,Metformin,50,2027-06-20,2026-11-22,193.0,Diabetes
+639,Cetirizine,98,2027-06-20,2026-11-21,193.0,Allergy
+640,Paracetamol,2,2027-05-20,2026-11-21,162.0,Pain Relief
+641,Amoxicillin,51,2027-05-20,2026-11-22,162.0,Antibiotic
+642,Metformin,55,,2026-11-22,,Diabetes
+643,Cetirizine,36,2027-06-20,2026-11-20,193.0,Allergy
+646,Cetirizine,8,2027-06-20,2026-11-20,193.0,Allergy
+647,Paracetamol,59,2027-05-20,2026-11-22,162.0,Pain Relief
+648,Atorvastatin,16,2027-06-20,2026-11-20,193.0,Cholesterol
+649,Amoxicillin,64,2027-06-20,2026-11-21,193.0,Antibiotic
+651,Amoxicillin,94,2027-08-15,2026-11-20,249.0,Antibiotic
+652,Paracetamol,35,,2026-11-22,,Pain Relief
+653,Paracetamol,64,2027-05-20,2026-11-21,162.0,Pain Relief
+654,Atorvastatin,73,,2026-11-20,,Cholesterol
+655,Metformin,74,2027-05-20,2026-11-22,162.0,Diabetes
+656,Paracetamol,6,2027-05-20,2026-11-20,162.0,Pain Relief
+657,Amoxicillin,50,2027-08-15,2026-11-20,249.0,Antibiotic
+658,Amoxicillin,71,2027-05-20,2026-11-22,162.0,Antibiotic
+659,Cetirizine,54,2027-06-20,2026-11-22,193.0,Allergy
+660,Metformin,74,2027-05-20,2026-11-21,162.0,Diabetes
+661,Paracetamol,23,2027-05-20,2026-11-20,162.0,Pain Relief
+662,Atorvastatin,9,,2026-11-21,,Cholesterol
+663,Metformin,42,2027-08-15,2026-11-20,249.0,Diabetes
+664,Atorvastatin,26,2027-08-15,2026-11-21,249.0,Cholesterol
+665,Atorvastatin,60,2027-06-20,2026-11-21,193.0,Cholesterol
+666,Atorvastatin,94,2027-06-20,2026-11-22,193.0,Cholesterol
+667,Amoxicillin,4,,2026-11-20,,Antibiotic
+670,Atorvastatin,63,,2026-11-20,,Cholesterol
+671,Amoxicillin,6,2027-05-20,2026-11-20,162.0,Antibiotic
+672,Atorvastatin,59,2027-08-15,2026-11-22,249.0,Cholesterol
+673,Paracetamol,82,2027-06-20,2026-11-21,193.0,Pain Relief
+675,Amoxicillin,41,2027-08-15,2026-11-21,249.0,Antibiotic
+676,Metformin,30,2027-08-15,2026-11-20,249.0,Diabetes
+677,Amoxicillin,20,2027-05-20,2026-11-20,162.0,Antibiotic
+678,Amoxicillin,53,2027-08-15,2026-11-20,249.0,Antibiotic
+680,Cetirizine,12,2027-05-20,2026-11-20,162.0,Allergy
+681,Metformin,28,2027-05-20,2026-11-21,162.0,Diabetes
+682,Amoxicillin,46,2027-06-20,2026-11-21,193.0,Antibiotic
+683,Atorvastatin,34,2027-08-15,2026-11-20,249.0,Cholesterol
+685,Atorvastatin,14,,2026-11-20,,Cholesterol
+686,Paracetamol,17,2027-06-20,2026-11-20,193.0,Pain Relief
+687,Cetirizine,75,2027-05-20,2026-11-22,162.0,Allergy
+688,Metformin,3,2027-05-20,2026-11-20,162.0,Diabetes
+689,Amoxicillin,17,,2026-11-20,,Antibiotic
+690,Metformin,7,,2026-11-20,,Diabetes
+691,Atorvastatin,64,,2026-11-20,,Cholesterol
+692,Cetirizine,46,2027-06-20,2026-11-20,193.0,Allergy
+693,Amoxicillin,20,,2026-11-20,,Antibiotic
+694,Atorvastatin,83,2027-06-20,2026-11-21,193.0,Cholesterol
+695,Cetirizine,8,,2026-11-20,,Allergy
+696,Metformin,26,,2026-11-22,,Diabetes
+697,Atorvastatin,49,2027-05-20,2026-11-22,162.0,Cholesterol
+698,Metformin,45,,2026-11-22,,Diabetes
+699,Atorvastatin,24,2027-08-15,2026-11-20,249.0,Cholesterol
+700,Metformin,100,2027-05-20,2026-11-21,162.0,Diabetes
+701,Paracetamol,68,,2026-11-21,,Pain Relief
+702,Atorvastatin,13,2027-06-20,2026-11-20,193.0,Cholesterol
+703,Amoxicillin,98,2027-05-20,2026-11-20,162.0,Antibiotic
+704,Atorvastatin,46,,2026-11-20,,Cholesterol
+705,Amoxicillin,95,2027-08-15,2026-11-22,249.0,Antibiotic
+706,Metformin,91,2027-05-20,2026-11-22,162.0,Diabetes
+707,Metformin,73,2027-06-20,2026-11-20,193.0,Diabetes
+709,Paracetamol,3,2027-06-20,2026-11-22,193.0,Pain Relief
+710,Cetirizine,17,2027-06-20,2026-11-21,193.0,Allergy
+711,Amoxicillin,8,2027-08-15,2026-11-20,249.0,Antibiotic
+712,Amoxicillin,100,2027-06-20,2026-11-20,193.0,Antibiotic
+713,Atorvastatin,48,2027-05-20,2026-11-22,162.0,Cholesterol
+715,Amoxicillin,82,,2026-11-21,,Antibiotic
+716,Metformin,29,2027-08-15,2026-11-22,249.0,Diabetes
+717,Atorvastatin,40,,2026-11-22,,Cholesterol
+718,Metformin,90,2027-05-20,2026-11-22,162.0,Diabetes
+719,Cetirizine,24,2027-05-20,2026-11-22,162.0,Allergy
+720,Metformin,82,2027-06-20,2026-11-22,193.0,Diabetes
+721,Paracetamol,43,2027-06-20,2026-11-22,193.0,Pain Relief
+722,Paracetamol,22,2027-08-15,2026-11-22,249.0,Pain Relief
+723,Paracetamol,58,2027-08-15,2026-11-20,249.0,Pain Relief
+724,Metformin,45,2027-05-20,2026-11-21,162.0,Diabetes
+726,Cetirizine,64,,2026-11-21,,Allergy
+727,Metformin,62,2027-05-20,2026-11-22,162.0,Diabetes
+728,Amoxicillin,5,2027-05-20,2026-11-21,162.0,Antibiotic
+729,Paracetamol,10,2027-05-20,2026-11-21,162.0,Pain Relief
+730,Amoxicillin,94,2027-06-20,2026-11-20,193.0,Antibiotic
+731,Atorvastatin,44,2027-05-20,2026-11-22,162.0,Cholesterol
+732,Atorvastatin,56,2027-05-20,2026-11-22,162.0,Cholesterol
+733,Amoxicillin,21,,2026-11-20,,Antibiotic
+734,Paracetamol,53,2027-06-20,2026-11-22,193.0,Pain Relief
+735,Atorvastatin,85,2027-08-15,2026-11-21,249.0,Cholesterol
+736,Metformin,51,2027-05-20,2026-11-22,162.0,Diabetes
+737,Atorvastatin,7,2027-06-20,2026-11-21,193.0,Cholesterol
+738,Paracetamol,85,2027-08-15,2026-11-22,249.0,Pain Relief
+739,Atorvastatin,4,2027-05-20,2026-11-20,162.0,Cholesterol
+740,Amoxicillin,61,2027-05-20,2026-11-20,162.0,Antibiotic
+741,Metformin,63,,2026-11-22,,Diabetes
+742,Metformin,24,,2026-11-21,,Diabetes
+743,Cetirizine,6,,2026-11-21,,Allergy
+744,Cetirizine,35,2027-06-20,2026-11-22,193.0,Allergy
+746,Metformin,97,,2026-11-22,,Diabetes
+747,Amoxicillin,67,,2026-11-21,,Antibiotic
+748,Atorvastatin,74,,2026-11-20,,Cholesterol
+749,Cetirizine,92,,2026-11-20,,Allergy
+750,Atorvastatin,16,2027-06-20,2026-11-21,193.0,Cholesterol
+751,Amoxicillin,28,2027-06-20,2026-11-20,193.0,Antibiotic
+752,Amoxicillin,88,2027-05-20,2026-11-21,162.0,Antibiotic
+753,Amoxicillin,77,2027-06-20,2026-11-21,193.0,Antibiotic
+754,Metformin,12,2027-05-20,2026-11-21,162.0,Diabetes
+755,Atorvastatin,36,2027-08-15,2026-11-22,249.0,Cholesterol
+756,Cetirizine,90,2027-05-20,2026-11-22,162.0,Allergy
+757,Atorvastatin,15,,2026-11-21,,Cholesterol
+758,Amoxicillin,14,2027-05-20,2026-11-22,162.0,Antibiotic
+759,Paracetamol,53,2027-08-15,2026-11-21,249.0,Pain Relief
+760,Cetirizine,5,,2026-11-20,,Allergy
+761,Metformin,5,,2026-11-21,,Diabetes
+762,Metformin,96,2027-05-20,2026-11-21,162.0,Diabetes
+763,Metformin,44,2027-05-20,2026-11-21,162.0,Diabetes
+764,Metformin,90,,2026-11-22,,Diabetes
+765,Paracetamol,18,2027-06-20,2026-11-21,193.0,Pain Relief
+766,Cetirizine,35,2027-08-15,2026-11-22,249.0,Allergy
+767,Cetirizine,25,2027-05-20,2026-11-21,162.0,Allergy
+768,Amoxicillin,95,,2026-11-21,,Antibiotic
+769,Atorvastatin,66,2027-05-20,2026-11-20,162.0,Cholesterol
+770,Paracetamol,18,,2026-11-22,,Pain Relief
+771,Atorvastatin,26,2027-06-20,2026-11-20,193.0,Cholesterol
+772,Amoxicillin,47,2027-05-20,2026-11-22,162.0,Antibiotic
+773,Amoxicillin,65,,2026-11-21,,Antibiotic
+774,Paracetamol,48,2027-06-20,2026-11-21,193.0,Pain Relief
+776,Metformin,96,2027-08-15,2026-11-22,249.0,Diabetes
+777,Paracetamol,7,,2026-11-20,,Pain Relief
+778,Atorvastatin,29,2027-06-20,2026-11-22,193.0,Cholesterol
+779,Amoxicillin,84,2027-08-15,2026-11-21,249.0,Antibiotic
+780,Atorvastatin,61,2027-05-20,2026-11-20,162.0,Cholesterol
+781,Amoxicillin,29,2027-05-20,2026-11-21,162.0,Antibiotic
+782,Atorvastatin,92,2027-08-15,2026-11-22,249.0,Cholesterol
+783,Metformin,45,,2026-11-21,,Diabetes
+785,Atorvastatin,1,2027-05-20,2026-11-22,162.0,Cholesterol
+786,Metformin,39,2027-08-15,2026-11-22,249.0,Diabetes
+787,Paracetamol,36,2027-08-15,2026-11-22,249.0,Pain Relief
+788,Metformin,84,2027-08-15,2026-11-22,249.0,Diabetes
+789,Metformin,8,2027-06-20,2026-11-22,193.0,Diabetes
+790,Cetirizine,93,2027-06-20,2026-11-20,193.0,Allergy
+791,Cetirizine,54,2027-08-15,2026-11-21,249.0,Allergy
+792,Cetirizine,44,2027-06-20,2026-11-22,193.0,Allergy
+793,Amoxicillin,86,,2026-11-21,,Antibiotic
+794,Atorvastatin,85,2027-06-20,2026-11-22,193.0,Cholesterol
+795,Amoxicillin,17,,2026-11-22,,Antibiotic
+796,Metformin,88,2027-06-20,2026-11-21,193.0,Diabetes
+797,Paracetamol,96,2027-06-20,2026-11-21,193.0,Pain Relief
+798,Cetirizine,48,2027-08-15,2026-11-21,249.0,Allergy
+801,Atorvastatin,68,,2026-11-21,,Cholesterol
+802,Cetirizine,18,2027-06-20,2026-11-20,193.0,Allergy
+803,Metformin,19,,2026-11-21,,Diabetes
+804,Amoxicillin,43,,2026-11-22,,Antibiotic
+805,Amoxicillin,1,2027-05-20,2026-11-21,162.0,Antibiotic
+806,Metformin,74,2027-06-20,2026-11-20,193.0,Diabetes
+807,Cetirizine,17,2027-05-20,2026-11-22,162.0,Allergy
+808,Cetirizine,55,,2026-11-21,,Allergy
+809,Cetirizine,94,2027-06-20,2026-11-21,193.0,Allergy
+811,Paracetamol,29,2027-06-20,2026-11-22,193.0,Pain Relief
+812,Metformin,50,2027-05-20,2026-11-22,162.0,Diabetes
+813,Atorvastatin,6,2027-05-20,2026-11-21,162.0,Cholesterol
+814,Metformin,56,2027-08-15,2026-11-22,249.0,Diabetes
+815,Amoxicillin,46,,2026-11-20,,Antibiotic
+816,Amoxicillin,3,,2026-11-20,,Antibiotic
+817,Amoxicillin,28,2027-06-20,2026-11-22,193.0,Antibiotic
+818,Paracetamol,16,2027-06-20,2026-11-21,193.0,Pain Relief
+820,Atorvastatin,85,2027-05-20,2026-11-20,162.0,Cholesterol
+821,Paracetamol,54,2027-05-20,2026-11-21,162.0,Pain Relief
+822,Cetirizine,61,2027-08-15,2026-11-22,249.0,Allergy
+824,Paracetamol,80,2027-08-15,2026-11-22,249.0,Pain Relief
+825,Amoxicillin,66,2027-05-20,2026-11-22,162.0,Antibiotic
+826,Atorvastatin,14,2027-05-20,2026-11-21,162.0,Cholesterol
+827,Amoxicillin,67,2027-08-15,2026-11-20,249.0,Antibiotic
+828,Metformin,21,2027-08-15,2026-11-20,249.0,Diabetes
+829,Atorvastatin,89,2027-06-20,2026-11-21,193.0,Cholesterol
+830,Metformin,86,2027-05-20,2026-11-20,162.0,Diabetes
+831,Paracetamol,20,,2026-11-20,,Pain Relief
+832,Atorvastatin,33,2027-05-20,2026-11-22,162.0,Cholesterol
+833,Amoxicillin,34,2027-08-15,2026-11-21,249.0,Antibiotic
+834,Paracetamol,6,2027-06-20,2026-11-21,193.0,Pain Relief
+835,Metformin,55,2027-08-15,2026-11-22,249.0,Diabetes
+836,Paracetamol,2,2027-05-20,2026-11-20,162.0,Pain Relief
+837,Amoxicillin,80,,2026-11-21,,Antibiotic
+838,Paracetamol,24,2027-08-15,2026-11-20,249.0,Pain Relief
+839,Cetirizine,35,,2026-11-21,,Allergy
+840,Cetirizine,15,2027-06-20,2026-11-20,193.0,Allergy
+841,Paracetamol,14,2027-06-20,2026-11-21,193.0,Pain Relief
+842,Atorvastatin,24,,2026-11-22,,Cholesterol
+843,Cetirizine,88,2027-05-20,2026-11-22,162.0,Allergy
+844,Amoxicillin,15,,2026-11-21,,Antibiotic
+845,Cetirizine,84,2027-08-15,2026-11-21,249.0,Allergy
+846,Paracetamol,86,2027-06-20,2026-11-21,193.0,Pain Relief
+848,Amoxicillin,20,,2026-11-22,,Antibiotic
+849,Atorvastatin,65,2027-06-20,2026-11-21,193.0,Cholesterol
+850,Cetirizine,97,2027-05-20,2026-11-21,162.0,Allergy
+851,Metformin,7,2027-08-15,2026-11-22,249.0,Diabetes
+852,Amoxicillin,52,,2026-11-20,,Antibiotic
+853,Paracetamol,12,,2026-11-21,,Pain Relief
+854,Cetirizine,96,,2026-11-22,,Allergy
+857,Metformin,84,2027-06-20,2026-11-22,193.0,Diabetes
+858,Cetirizine,7,2027-08-15,2026-11-20,249.0,Allergy
+859,Cetirizine,92,,2026-11-22,,Allergy
+860,Metformin,13,2027-05-20,2026-11-22,162.0,Diabetes
+861,Amoxicillin,82,2027-08-15,2026-11-21,249.0,Antibiotic
+862,Atorvastatin,6,2027-05-20,2026-11-20,162.0,Cholesterol
+863,Cetirizine,14,,2026-11-21,,Allergy
+864,Atorvastatin,51,2027-05-20,2026-11-20,162.0,Cholesterol
+865,Cetirizine,92,2027-06-20,2026-11-21,193.0,Allergy
+866,Paracetamol,82,2027-05-20,2026-11-22,162.0,Pain Relief
+867,Atorvastatin,59,,2026-11-22,,Cholesterol
+868,Atorvastatin,64,2027-06-20,2026-11-20,193.0,Cholesterol
+869,Atorvastatin,75,,2026-11-21,,Cholesterol
+870,Atorvastatin,89,2027-06-20,2026-11-22,193.0,Cholesterol
+871,Amoxicillin,14,2027-06-20,2026-11-21,193.0,Antibiotic
+872,Atorvastatin,65,2027-08-15,2026-11-21,249.0,Cholesterol
+873,Cetirizine,36,2027-06-20,2026-11-21,193.0,Allergy
+874,Metformin,18,,2026-11-20,,Diabetes
+876,Metformin,26,2027-06-20,2026-11-20,193.0,Diabetes
+877,Atorvastatin,87,2027-08-15,2026-11-20,249.0,Cholesterol
+878,Amoxicillin,91,2027-08-15,2026-11-20,249.0,Antibiotic
+879,Metformin,87,,2026-11-22,,Diabetes
+880,Atorvastatin,2,,2026-11-22,,Cholesterol
+881,Paracetamol,7,2027-06-20,2026-11-22,193.0,Pain Relief
+882,Paracetamol,37,2027-06-20,2026-11-22,193.0,Pain Relief
+883,Metformin,89,2027-05-20,2026-11-21,162.0,Diabetes
+884,Amoxicillin,46,2027-05-20,2026-11-21,162.0,Antibiotic
+885,Paracetamol,96,2027-06-20,2026-11-22,193.0,Pain Relief
+886,Atorvastatin,89,2027-08-15,2026-11-22,249.0,Cholesterol
+887,Paracetamol,54,,2026-11-22,,Pain Relief
+888,Metformin,2,2027-05-20,2026-11-22,162.0,Diabetes
+889,Metformin,29,,2026-11-22,,Diabetes
+891,Amoxicillin,88,2027-06-20,2026-11-20,193.0,Antibiotic
+893,Cetirizine,17,2027-08-15,2026-11-20,249.0,Allergy
+894,Atorvastatin,43,2027-05-20,2026-11-21,162.0,Cholesterol
+895,Amoxicillin,77,2027-08-15,2026-11-20,249.0,Antibiotic
+896,Atorvastatin,63,2027-08-15,2026-11-22,249.0,Cholesterol
+897,Atorvastatin,68,2027-08-15,2026-11-20,249.0,Cholesterol
+898,Amoxicillin,54,2027-06-20,2026-11-22,193.0,Antibiotic
+899,Atorvastatin,29,2027-08-15,2026-11-20,249.0,Cholesterol
+900,Metformin,28,2027-08-15,2026-11-22,249.0,Diabetes
+901,Atorvastatin,15,2027-05-20,2026-11-22,162.0,Cholesterol
+902,Metformin,6,2027-06-20,2026-11-22,193.0,Diabetes
+904,Atorvastatin,67,2027-05-20,2026-11-21,162.0,Cholesterol
+906,Metformin,42,2027-06-20,2026-11-22,193.0,Diabetes
+907,Paracetamol,99,2027-06-20,2026-11-22,193.0,Pain Relief
+908,Atorvastatin,27,2027-05-20,2026-11-22,162.0,Cholesterol
+909,Amoxicillin,14,,2026-11-20,,Antibiotic
+910,Atorvastatin,83,,2026-11-20,,Cholesterol
+912,Paracetamol,72,2027-08-15,2026-11-20,249.0,Pain Relief
+913,Atorvastatin,53,2027-08-15,2026-11-21,249.0,Cholesterol
+915,Cetirizine,83,2027-05-20,2026-11-22,162.0,Allergy
+916,Atorvastatin,90,2027-05-20,2026-11-20,162.0,Cholesterol
+917,Metformin,38,2027-05-20,2026-11-22,162.0,Diabetes
+918,Metformin,98,2027-08-15,2026-11-21,249.0,Diabetes
+919,Cetirizine,61,2027-05-20,2026-11-20,162.0,Allergy
+920,Atorvastatin,70,,2026-11-21,,Cholesterol
+921,Amoxicillin,2,2027-08-15,2026-11-22,249.0,Antibiotic
+923,Atorvastatin,40,2027-05-20,2026-11-20,162.0,Cholesterol
+924,Metformin,21,2027-06-20,2026-11-20,193.0,Diabetes
+925,Amoxicillin,25,2027-08-15,2026-11-20,249.0,Antibiotic
+926,Amoxicillin,97,2027-05-20,2026-11-22,162.0,Antibiotic
+927,Cetirizine,38,2027-05-20,2026-11-22,162.0,Allergy
+928,Paracetamol,93,2027-06-20,2026-11-22,193.0,Pain Relief
+930,Amoxicillin,25,2027-05-20,2026-11-21,162.0,Antibiotic
+931,Cetirizine,89,2027-08-15,2026-11-22,249.0,Allergy
+933,Amoxicillin,29,2027-06-20,2026-11-22,193.0,Antibiotic
+934,Cetirizine,18,2027-08-15,2026-11-22,249.0,Allergy
+935,Metformin,58,,2026-11-21,,Diabetes
+936,Metformin,23,2027-05-20,2026-11-22,162.0,Diabetes
+937,Atorvastatin,18,2027-08-15,2026-11-22,249.0,Cholesterol
+938,Amoxicillin,94,2027-05-20,2026-11-20,162.0,Antibiotic
+939,Paracetamol,75,2027-05-20,2026-11-22,162.0,Pain Relief
+940,Cetirizine,5,2027-06-20,2026-11-22,193.0,Allergy
+942,Metformin,18,2027-08-15,2026-11-21,249.0,Diabetes
+943,Atorvastatin,47,,2026-11-22,,Cholesterol
+944,Paracetamol,97,2027-06-20,2026-11-22,193.0,Pain Relief
+945,Amoxicillin,73,2027-06-20,2026-11-22,193.0,Antibiotic
+947,Amoxicillin,9,2027-06-20,2026-11-21,193.0,Antibiotic
+948,Metformin,67,2027-06-20,2026-11-21,193.0,Diabetes
+949,Cetirizine,6,,2026-11-20,,Allergy
+950,Metformin,95,2027-08-15,2026-11-21,249.0,Diabetes
+951,Atorvastatin,49,2027-06-20,2026-11-22,193.0,Cholesterol
+952,Cetirizine,67,2027-05-20,2026-11-21,162.0,Allergy
+953,Cetirizine,67,2027-06-20,2026-11-21,193.0,Allergy
+954,Metformin,63,2027-08-15,2026-11-21,249.0,Diabetes
+955,Atorvastatin,57,2027-06-20,2026-11-20,193.0,Cholesterol
+956,Amoxicillin,28,2027-08-15,2026-11-20,249.0,Antibiotic
+957,Amoxicillin,85,2027-05-20,2026-11-20,162.0,Antibiotic
+958,Cetirizine,62,2027-05-20,2026-11-22,162.0,Allergy
+959,Cetirizine,83,2027-06-20,2026-11-21,193.0,Allergy
+961,Amoxicillin,74,2027-05-20,2026-11-20,162.0,Antibiotic
+962,Paracetamol,67,2027-06-20,2026-11-21,193.0,Pain Relief
+963,Atorvastatin,93,2027-05-20,2026-11-22,162.0,Cholesterol
+964,Metformin,58,2027-06-20,2026-11-22,193.0,Diabetes
+965,Cetirizine,29,2027-06-20,2026-11-21,193.0,Allergy
+968,Atorvastatin,50,,2026-11-20,,Cholesterol
+969,Paracetamol,20,,2026-11-22,,Pain Relief
+970,Paracetamol,69,2027-05-20,2026-11-22,162.0,Pain Relief
+971,Paracetamol,78,2027-06-20,2026-11-22,193.0,Pain Relief
+972,Paracetamol,67,,2026-11-21,,Pain Relief
+973,Metformin,30,,2026-11-21,,Diabetes
+974,Cetirizine,55,2027-05-20,2026-11-20,162.0,Allergy
+975,Metformin,11,2027-06-20,2026-11-21,193.0,Diabetes
+976,Atorvastatin,33,,2026-11-20,,Cholesterol
+977,Paracetamol,74,2027-05-20,2026-11-22,162.0,Pain Relief
+978,Paracetamol,84,,2026-11-20,,Pain Relief
+979,Metformin,20,2027-05-20,2026-11-21,162.0,Diabetes
+980,Atorvastatin,73,,2026-11-21,,Cholesterol
+981,Atorvastatin,97,,2026-11-20,,Cholesterol
+982,Cetirizine,23,,2026-11-21,,Allergy
+983,Atorvastatin,40,2027-08-15,2026-11-22,249.0,Cholesterol
+984,Metformin,95,,2026-11-20,,Diabetes
+985,Paracetamol,90,,2026-11-20,,Pain Relief
+986,Paracetamol,44,,2026-11-22,,Pain Relief
+987,Atorvastatin,21,2027-05-20,2026-11-21,162.0,Cholesterol
+988,Paracetamol,61,2027-06-20,2026-11-22,193.0,Pain Relief
+989,Cetirizine,29,2027-08-15,2026-11-21,249.0,Allergy
+990,Paracetamol,52,,2026-11-22,,Pain Relief
+992,Cetirizine,85,2027-06-20,2026-11-22,193.0,Allergy
+993,Metformin,79,2027-06-20,2026-11-20,193.0,Diabetes
+994,Paracetamol,21,2027-05-20,2026-11-20,162.0,Pain Relief
+995,Metformin,86,2027-08-15,2026-11-21,249.0,Diabetes
+996,Cetirizine,95,2027-05-20,2026-11-22,162.0,Allergy
+999,Amoxicillin,74,,2026-11-20,,Antibiotic
+1000,Metformin,72,2027-05-20,2026-11-20,162.0,Diabetes
