@@ -1,0 +1,5 @@
+pandas
+python-dotenv
+Faker
+pytest
+flake8
