@@ -1,0 +1,4 @@
+2026-12-08 23:02:08,707 - INFO - Extracted 4 holiday records
+2026-12-08 23:02:08,710 - INFO - Cleaned holiday records: 4
+2026-12-08 23:02:08,714 - INFO - Holiday dataloaded successfully
+2026-12-08 23:02:08,714 - INFO - ETL run completed successfully
